@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insura – Insurance Support Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="chat">
+  <header><h1>🛡️ Insura</h1><p>AI insurance support assistant</p></header>
+  <div id="messages"></div>
+  <div class="chips">
+    <button class="chip">How do I file a claim?</button>
+    <button class="chip">Status of POL-1001</button>
+    <button class="chip">When is my premium due?</button>
+  </div>
+  <div class="input">
+    <input id="input" placeholder="Type your question..." autocomplete="off">
+    <button id="send">Send</button>
+  </div>
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

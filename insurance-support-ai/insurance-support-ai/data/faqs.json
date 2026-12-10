@@ -1,0 +1,18 @@
+[
+  {"topic": "file a claim", "keywords": ["claim", "file", "accident", "damage", "report"],
+   "answer": "To file a claim: (1) ensure everyone is safe, (2) gather photos, police report (if any) and your policy number, (3) submit via our app, website or by calling 1-800-555-0100. A claims adjuster is usually assigned within 24 hours."},
+  {"topic": "claim status", "keywords": ["status", "track", "progress", "claim", "update"],
+   "answer": "You can track your claim in the app under 'My Claims' or by sharing your claim number with us. Typical processing time is 5-10 business days after all documents are received."},
+  {"topic": "premium payment", "keywords": ["premium", "pay", "payment", "bill", "due", "invoice"],
+   "answer": "Premiums can be paid online, via auto-debit, UPI, card or bank transfer. A 15-day grace period applies after the due date before the policy may lapse."},
+  {"topic": "policy renewal", "keywords": ["renew", "renewal", "expire", "expiry", "lapse"],
+   "answer": "Renewal reminders are sent 30 days before expiry. You can renew online with no paperwork if there are no changes. Renewing before expiry preserves your no-claim bonus."},
+  {"topic": "coverage", "keywords": ["cover", "coverage", "covered", "include", "exclusion", "exclusions"],
+   "answer": "Coverage depends on your plan. Common inclusions: accidental damage, theft, third-party liability and hospitalization (health plans). Common exclusions: intentional damage, driving under influence, pre-existing conditions during waiting periods. Check your policy schedule for specifics."},
+  {"topic": "cancel policy", "keywords": ["cancel", "cancellation", "refund", "terminate"],
+   "answer": "You can cancel anytime by submitting a request. A pro-rata refund is issued minus administrative charges, provided no claim has been made. Free-look cancellation is available within 15 days of purchase."},
+  {"topic": "update details", "keywords": ["update", "change", "address", "nominee", "phone", "email", "details"],
+   "answer": "Contact details and nominee information can be updated in the app under 'Profile' or by sending a request with ID proof. Changes are reflected within 2 business days."},
+  {"topic": "documents", "keywords": ["document", "documents", "papers", "required", "proof"],
+   "answer": "Typical documents: policy number, government ID, claim form, photos/invoices of damage, police report or FIR (for theft/accident) and medical bills (for health claims)."}
+]
